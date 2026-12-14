@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO & GEO (Localización Lanús, Buenos Aires) -->
+  <title>SETAS | Gírgolas Frescas del Día en Lanús · Del Cultivo a tu Mesa</title>
+  <meta name="description" content="Gírgolas frescas cosechadas en el día en bandejas de 250g. Entregas y puntos de retiro en Lanús Oeste, Lanús Este, Escalada y Valentín Alsina. Superalimento natural sin TACC." />
+  <meta name="keywords" content="gírgolas frescas Lanús, comprar hongos comestibles Lanús, setas frescas zona sur, superalimento sin TACC, gírgolas 250g, hongos para veganos deportistas diabéticos" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://setas.com.ar/" />
+
+  <!-- Geo Tags para posicionamiento local -->
+  <meta name="geo.region" content="AR-B" />
+  <meta name="geo.placename" content="Lanús, Buenos Aires" />
+  <meta name="geo.position" content="-34.7033;-58.3953" />
+  <meta name="ICBM" content="-34.7033, -58.3953" />
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SETAS · Gírgolas Frescas del Día en Lanús" />
+  <meta property="og:description" content="Del cultivo a tu mesa en bandejas de 250g. Cosecha diaria limitada con entrega en Lanús." />
+  <meta property="og:url" content="https://setas.com.ar/" />
+  <meta property="og:locale" content="es_AR" />
+
+  <!-- Datos Estructurados Schema.org (SEO + GEO + FAQ para motores de IA) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://setas.com.ar/#negocio",
+        "name": "SETAS",
+        "url": "https://setas.com.ar",
+        "description": "Productores locales de gírgolas frescas cosechadas en el día en bandejas de 250g con entrega en el partido de Lanús.",
+        "areaServed": [
+          { "@type": "City", "name": "Lanús Oeste" },
+          { "@type": "City", "name": "Lanús Este" },
+          { "@type": "City", "name": "Remedios de Escalada" },
+          { "@type": "City", "name": "Valentín Alsina" },
+          { "@type": "City", "name": "Gerli" }
+        ],
+        "priceRange": "$$"
+      },
+      {
+        "@type": "Product",
+        "name": "Bandeja de Gírgolas Frescas del Día (250g)",
+        "description": "Gírgolas frescas recién cosechadas, envasadas en bandeja de 250 gramos. Ideales para deportistas, veganos, celíacos y alimentación saludable.",
+        "brand": { "@type": "Brand", "name": "SETAS" },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "ARS",
+          "price": "4500",
+          "availability": "https://schema.org/InStock",
+          "areaServed": "Lanús, Buenos Aires"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué sabor y textura tienen las gírgolas frescas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tienen un sabor suave, delicado y ligeramente umami, con una textura firme y carnosa muy diferente al champiñón común. Al dorarse en sartén quedan tiernas por dentro y levemente crocantes por fuera."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué conviene comprar gírgolas cosechadas en el día?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Las setas frescas pierden agua, firmeza y nutrientes con los días de almacenamiento. Al cosecharse en el día en Lanús, llegan a tu mesa con máxima frescura y duran entre 5 y 7 días en heladera."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se limpian y guardan las gírgolas en casa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No se lavan bajo el chorro de agua porque absorben humedad. Si hace falta, se limpian apenas con un paño húmedo o servilleta y se guardan en heladera dentro de su bandeja o bolsa de papel."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tipografía limpia y liviana -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-soft: #f2efe9;
+      --text: #1c241e;
+      --text-muted: #5a655d;
+      --primary: #2d5a3c;
+      --primary-dark: #1f402a;
+      --accent: #c87d4b;
+      --border: #e4dfd5;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(28, 36, 30, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    /* ================= ANIMACIÓN DE PORTADA DOBLE Z ================= */
+    #intro-overlay {
+      position: fixed;
+      inset: 0;
+      background: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      animation: fadeOutOverlay 0.55s ease forwards;
+      animation-delay: 1.45s;
+      pointer-events: none;
+    }
+
+    .zz-intro-stage {
+      position: relative;
+      width: 140px;
+      height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .z-piece {
+      position: absolute;
+      width: 64px;
+      height: 64px;
+      stroke: #faf9f6;
+      stroke-width: 7;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .z-left {
+      animation: splitLeft 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: 0.35s;
+    }
+
+    .z-right {
+      opacity: 0;
+      animation: splitRight 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: 0.35s;
+    }
+
+    .intro-caption {
+      color: #c7cfc9;
+      font-size: 0.8rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      margin-top: 12px;
+      opacity: 0;
+      animation: fadeInUpSimple 0.5s ease forwards;
+      animation-delay: 0.55s;
+    }
+
+    @keyframes splitLeft {
+      0% { transform: translateX(0) scale(0.85); }
+      100% { transform: translateX(-22px) scale(1); }
+    }
+
+    @keyframes splitRight {
+      0% { opacity: 0; transform: translateX(0) scale(0.85); }
+      30% { opacity: 1; }
+      100% { opacity: 1; transform: translateX(22px) scale(1); }
+    }
+
+    @keyframes fadeOutOverlay {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    @keyframes fadeInUpSimple {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ================= NAVBAR ================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 249, 246, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: 0.06em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--primary); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(45, 90, 60, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      padding: 72px 0 64px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #e7f2ea;
+      color: var(--primary-dark);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #239b56;
+      animation: pulseLive 1.8s infinite;
+    }
+
+    @keyframes pulseLive {
+      0% { box-shadow: 0 0 0 0 rgba(35, 155, 86, 0.65); }
+      70% { box-shadow: 0 0 0 9px rgba(35, 155, 86, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(35, 155, 86, 0); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span { color: var(--primary); }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Tarjeta visual del Hero (sin fotos de cultivo, 100% producto y frescura) */
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-visual-box {
+      background: linear-gradient(135deg, #eef4ef 0%, #f7f1e8 100%);
+      border-radius: 18px;
+      padding: 28px 22px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .tray-pill {
+      display: inline-block;
+      background: var(--text);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      text-align: center;
+    }
+
+    .stat-item {
+      background: var(--bg);
+      padding: 12px 8px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .stat-item strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .stat-item span {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= SECCIONES GENERALES ================= */
+    section { padding: 68px 0; }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .section-head p { color: var(--text-muted); }
+
+    /* Animación Reveal al hacer Scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ================= BENEFICIOS POR PERFIL ================= */
+    .profiles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .profile-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .profile-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--surface-soft);
+      color: var(--primary-dark);
+      padding: 5px 11px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .profile-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .profile-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= PRESENTACIONES (ACTIVA + PRÓXIMAMENTE OPACO) ================= */
+    .presentations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .pres-card {
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 24px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .pres-badge-active {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      align-self: flex-start;
+      margin-bottom: 14px;
+    }
+
+    /* Estado opaco para próximas presentaciones */
+    .pres-card.coming-soon {
+      border: 1px dashed #c8c1b4;
+      background: rgba(255, 255, 255, 0.55);
+      opacity: 0.58;
+      filter: grayscale(35%);
+      transition: opacity 0.3s ease, filter 0.3s ease;
+    }
+
+    .pres-card.coming-soon:hover {
+      opacity: 0.78;
+      filter: grayscale(10%);
+    }
+
+    .pres-badge-soon {
+      background: #e6e1d6;
+      color: #4f4b42;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      align-self: flex-start;
+      margin-bottom: 14px;
+    }
+
+    /* ================= COCINA INTERACTIVA ================= */
+    .kitchen-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .kitchen-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .k-tab {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+    }
+
+    .k-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .k-panel {
+      display: none;
+      animation: fadeInUpSimple 0.35s ease;
+    }
+
+    .k-panel.active { display: block; }
+
+    .k-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .k-step {
+      background: var(--bg);
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .k-step strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* ================= PEDIDOS Y STOCK DIARIO ================= */
+    .order-wrapper {
+      background: var(--text);
+      color: #faf9f6;
+      border-radius: 26px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .stock-counter-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 18px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+
+    .stock-number {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: #7ee2a8;
+      line-height: 1;
+    }
+
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #d7ddd9;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.09);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-group select option { color: var(--text); }
+
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .qty-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: none;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .transfer-box {
+      display: none;
+      margin-top: 18px;
+      background: #141a16;
+      border: 1px solid #355440;
+      border-radius: 16px;
+      padding: 18px;
+      animation: fadeInUpSimple 0.35s ease;
+    }
+
+    .alias-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,0.07);
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin: 10px 0;
+      font-family: monospace;
+      font-size: 0.95rem;
+    }
+
+    /* ================= Q&A / PREGUNTAS FRECUENTES ================= */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      transition: border-color 0.2s;
+    }
+
+    details[open] { border-color: var(--primary); }
+
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--primary);
+      font-weight: 800;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after { transform: rotate(45deg); }
+
+    details p {
+      margin-top: 12px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero, .order-wrapper { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ANIMACIÓN INTRO DOBLE Z -->
+  <div id="intro-overlay" aria-hidden="true">
+    <div class="zz-intro-stage">
+      <svg class="z-piece z-left" viewBox="0 0 64 64">
+        <path d="M14 16 H50 L14 48 H50" />
+      </svg>
+      <svg class="z-piece z-right" viewBox="0 0 64 64">
+        <path d="M14 16 H50 L14 48 H50" />
+      </svg>
+    </div>
+    <span class="intro-caption">setas.com.ar · Lanús</span>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="SETAS Inicio">
+        <!-- Logo minimalista Doble Z -->
+        <svg width="42" height="28" viewBox="0 0 88 56" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 12 H36 L8 44 H36" />
+          <path d="M48 12 H76 L48 44 H76" stroke="#2d5a3c" />
+        </svg>
+        <span>SETAS</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#presentaciones">Presentaciones</a></li>
+        <li><a href="#cocina">Cómo cocinarlas</a></li>
+        <li><a href="#faq">Dudas rápidas</a></li>
+      </ul>
+      <a href="#pedir" class="btn btn-primary">Reservar hoy</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA / HERO -->
+    <section class="hero container">
+      <div>
+        <div class="live-badge">
+          <span class="pulse-dot"></span>
+          <span>Cosecha del día · Entregas en Lanús</span>
+        </div>
+        <h1>Gírgolas frescas del día, <span>del cultivo a tu mesa.</span></h1>
+        <p>
+          Cosechamos en el día y preparamos bandejas de <strong>250 g</strong> para que recibas un superalimento real, firme y lleno de sabor sin intermediarios ni días de cámara.
+        </p>
+        <div class="hero-actions">
+          <a href="#pedir" class="btn btn-primary">Ver bandejas de hoy</a>
+          <a href="#cocina" class="btn btn-outline">Aprender a cocinarlas</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="hero-visual-box">
+          <span class="tray-pill">Presentación Lanzamiento</span>
+          <!-- Ilustración minimalista de gírgolas frescas en bandeja -->
+          <svg width="130" height="90" viewBox="0 0 140 95" fill="none" style="margin: 6px auto; display: block;">
+            <path d="M22 65 L32 82 H108 L118 65 Z" fill="#d9cbb8" stroke="#1c241e" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M35 64 C30 42, 62 34, 68 56 C70 61, 62 64, 52 64 Z" fill="#efe9df" stroke="#1c241e" stroke-width="2.5"/>
+            <path d="M62 64 C60 36, 102 30, 106 55 C107 61, 96 64, 80 64 Z" fill="#f7f4ee" stroke="#1c241e" stroke-width="2.5"/>
+            <path d="M48 64 C48 48, 78 46, 80 64 Z" fill="#e2d9c8" stroke="#1c241e" stroke-width="2.5"/>
+          </svg>
+          <h3 style="font-size: 1.25rem; margin-top: 6px;">Bandeja Gírgolas Frescas · 250 g</h3>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 4px;">
+            Rinde 2 a 3 porciones abundantes · 100 % natural
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>Hoy</strong>
+            <span>Cosecha fresca</span>
+          </div>
+          <div class="stat-item">
+            <strong>5–7 días</strong>
+            <span>En heladera</span>
+          </div>
+          <div class="stat-item">
+            <strong>Lanús</strong>
+            <span>Envío / Retiro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS POR PERFIL -->
+    <section id="beneficios" class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Nutrición real para tu día a día</span>
+        <h2>¿Por qué sumar gírgolas a tu alimentación?</h2>
+        <p>No necesitás cambiar toda tu rutina para comer mejor. Encontrá cómo este superalimento acompaña lo que hoy buscás para tu salud.</p>
+      </div>
+
+      <div class="profiles-grid">
+        <article class="profile-card reveal">
+          <span class="profile-tag">Superalimento diario</span>
+          <h3>Nutrición densa en cada comida</h3>
+          <p>Aportan proteínas vegetales, fibra prebiótica, vitaminas del grupo B, antioxidantes y minerales esenciales en un ingrediente fresco y versátil.</p>
+        </article>
+
+        <article class="profile-card reveal">
+          <span class="profile-tag">Deportistas y vida activa</span>
+          <h3>Energía limpia y buena recuperación</h3>
+          <p>Livianas, de fácil digestión y con aminoácidos y micronutrientes que acompañan el rendimiento físico sin sensación de pesadez.</p>
+        </article>
+
+        <article class="profile-card reveal">
+          <span class="profile-tag">Celíacos</span>
+          <h3>100 % libre de gluten por naturaleza</h3>
+          <p>Un alimento puro, sin harinas ni procesados, ideal para dar textura, volumen y sabor gourmet a platos cotidianos sin TACC.</p>
+        </article>
+
+        <article class="profile-card reveal">
+          <span class="profile-tag">Diabéticos y control glucémico</span>
+          <h3>Alta saciedad y bajos carbohidratos</h3>
+          <p>Su combinación de fibra y agua ayuda a lograr platos saciantes y nutritivos con muy bajo impacto glucémico dentro de una dieta equilibrada.</p>
+        </article>
+
+        <article class="profile-card reveal">
+          <span class="profile-tag">Veganos y vegetarianos</span>
+          <h3>Textura carnosa y sabor umami</h3>
+          <p>Por su firmeza natural, reemplazan con éxito la textura de la carne en salteados, rellenos, tacos o milanesas vegetales.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRESENTACIONES (ACTIVA + PRÓXIMAMENTE OPACO) -->
+    <section id="presentaciones" class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Nuestros formatos</span>
+        <h2>Empezamos por lo más fresco</h2>
+        <p>Hoy nos enfocamos 100 % en gírgolas frescas cosechadas en el día. Muy pronto sumaremos nuevas presentaciones para tu alacena y bienestar.</p>
+      </div>
+
+      <div class="presentations-grid">
+        <!-- Presentación 1: ACTIVA -->
+        <article class="pres-card reveal">
+          <div>
+            <span class="pres-badge-active">Disponible hoy</span>
+            <h3>Gírgolas Frescas · 250 g</h3>
+            <p style="color: var(--text-muted); font-size: 0.93rem; margin: 10px 0 18px;">
+              Cosechadas en el día y entregadas en bandeja respirable de 250 g. Máxima ternura, aroma suave y listas para cocinar en 5 minutos.
+            </p>
+          </div>
+          <a href="#pedir" class="btn btn-primary" style="width: 100%;">Reservar bandeja</a>
+        </article>
+
+        <!-- Presentación 2: PRÓXIMAMENTE (OPACA) -->
+        <article class="pres-card coming-soon reveal" aria-label="Gírgolas Deshidratadas Próximamente">
+          <div>
+            <span class="pres-badge-soon">Próximamente</span>
+            <h3>Gírgolas Deshidratadas</h3>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-top: 10px;">
+              Sabor concentrado de larga duración. Se hidratan en 15 minutos con agua tibia para tener siempre en tu alacena.
+            </p>
+          </div>
+        </article>
+
+        <!-- Presentación 3: PRÓXIMAMENTE (OPACA) -->
+        <article class="pres-card coming-soon reveal" aria-label="Setas en Polvo Próximamente">
+          <div>
+            <span class="pres-badge-soon">Próximamente</span>
+            <h3>Setas en Polvo</h3>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-top: 10px;">
+              Una cucharadita directa en sopas, salsas, licuados o masas para sumar nutrientes y sabor umami sin cambiar tu rutina.
+            </p>
+          </div>
+        </article>
+
+        <!-- Presentación 4: PRÓXIMAMENTE (OPACA) -->
+        <article class="pres-card coming-soon reveal" aria-label="Extractos Próximamente">
+          <div>
+            <span class="pres-badge-soon">Próximamente</span>
+            <h3>Extractos Concentrados</h3>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-top: 10px;">
+              Fórmulas funcionales concentradas en gotas para potenciar enfoque, inmunidad y vitalidad diaria.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EN LA COCINA: DE LO SIMPLE A LO ELABORADO -->
+    <section id="cocina" class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Sin complicaciones</span>
+        <h2>Cómo cocinarlas: de 5 minutos a plato de chef</h2>
+        <p>Si nunca cocinaste setas frescas, no te preocupes: no se pelan, no se hierven y se preparan más rápido que un bife.</p>
+      </div>
+
+      <div class="kitchen-box reveal">
+        <div class="kitchen-tabs" role="tablist">
+          <button class="k-tab active" data-target="nivel1" role="tab">Nivel 1 · Súper simple (5 min)</button>
+          <button class="k-tab" data-target="nivel2" role="tab">Nivel 2 · Comidas de todos los días</button>
+          <button class="k-tab" data-target="nivel3" role="tab">Nivel 3 · Con más producción</button>
+        </div>
+
+        <div id="nivel1" class="k-panel active">
+          <h3>Salteado expreso para sumar a cualquier plato</h3>
+          <p style="color: var(--text-muted); margin-top: 6px;">Ideal para tu primera bandeja: sentí su textura y sabor natural en minutos.</p>
+          <div class="k-steps">
+            <div class="k-step">
+              <strong>1. Desmenuzá con la mano</strong>
+              Separá las gírgolas en tiras con los dedos (como desmechar pollo). No hace falta cuchillo.
+            </div>
+            <div class="k-step">
+              <strong>2. Sartén bien caliente</strong>
+              Agregá un hilo de aceite de oliva o manteca, ajo picado y las tiras de gírgola sin encimarlas demasiado.
+            </div>
+            <div class="k-step">
+              <strong>3. Dorá 4 a 5 minutos</strong>
+              Salá al final para que no suelten agua antes de tiempo. Servilas sobre tostadas, arroz, fideos o huevos revueltos.
+            </div>
+          </div>
+        </div>
+
+        <div id="nivel2" class="k-panel">
+          <h3>Rellenos y salteados para resolver el almuerzo o la cena</h3>
+          <p style="color: var(--text-muted); margin-top: 6px;">Absorben el sabor de tus condimentos favoritos y rinden muchísimo.</p>
+          <div class="k-steps">
+            <div class="k-step">
+              <strong>Tarta o empanadas jugosas</strong>
+              Salteá cebolla, morrón y gírgolas desmenuzadas con pimentón y queso crema. Relleno liviano y sabroso.
+            </div>
+            <div class="k-step">
+              <strong>Wok con vegetales</strong>
+              Sumalas en los últimos 5 minutos de un salteado de zanahoria, zapallito, salsa de soja y semillas de sésamo.
+            </div>
+            <div class="k-step">
+              <strong>Tacos o fajitas</strong>
+              Condimentadas con comino, ajo y limón quedan con textura firme perfecta para tortillas de maíz o trigo.
+            </div>
+          </div>
+        </div>
+
+        <div id="nivel3" class="k-panel">
+          <h3>Platos protagonistas para lucirte el fin de semana</h3>
+          <p style="color: var(--text-muted); margin-top: 6px;">Cuando ya les agarraste la mano, aprovechá sus pencas enteras.</p>
+          <div class="k-steps">
+            <div class="k-step">
+              <strong>Milanesas de gírgolas enteras</strong>
+              Elegí los sombreros más grandes, pasalos por huevo condimentado y pan rallado (o rebozador sin TACC) y hacelas al horno o fritas.
+            </div>
+            <div class="k-step">
+              <strong>Risotto cremoso de setas</strong>
+              Dorá las gírgolas aparte y incorporalas al final del risotto con queso estacionado y perejil fresco.
+            </div>
+            <div class="k-step">
+              <strong>Al horno a la provenzal</strong>
+              Asalas enteras a fuego fuerte con oliva, ajo, perejil y un toque de vino blanco hasta que los bordes queden crocantes.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PEDIDOS Y STOCK DIARIO EN LANÚS -->
+    <section id="pedir" class="container">
+      <div class="order-wrapper reveal">
+        <div>
+          <span class="eyebrow" style="color: #7ee2a8;">Cosecha limitada · Lanús</span>
+          <h2 style="font-size: 2rem; line-height: 1.2;">Reservá tus bandejas frescas de hoy</h2>
+          <p style="color: #cfd7d2; margin-top: 12px;">
+            Trabajamos por cupo diario para asegurarte que cada bandeja de <strong>250 g</strong> haya sido cosechada en el día.
+          </p>
+
+          <div class="stock-counter-box">
+            <div style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: #cfd7d2;">
+              Disponibilidad en tiempo real
+            </div>
+            <div style="display: flex; align-items: baseline; gap: 12px; margin-top: 6px;">
+              <span id="stock-display" class="stock-number">18</span>
+              <span style="font-weight: 700;">bandejas de 250 g disponibles hoy</span>
+            </div>
+            <p style="font-size: 0.84rem; color: #b7c2bc; margin-top: 8px;">
+              Precio por bandeja (250 g): <strong id="unit-price-text">$4.500</strong> · Próximamente packs semanales y mensuales.
+            </p>
+          </div>
+
+          <ul style="list-style: none; display: grid; gap: 10px; font-size: 0.92rem; color: #dce3de;">
+            <li>✓ <strong>Pago por transferencia:</strong> simple, directo y sin recargos.</li>
+            <li>✓ <strong>Entregas por zona en Lanús</strong> o retiro en punto acordado.</li>
+            <li>✓ Confirmás tu cupo y nos mandás el comprobante por WhatsApp en 1 clic.</li>
+          </ul>
+        </div>
+
+        <!-- Formulario interactivo de reserva -->
+        <div style="background: rgba(255,255,255,0.05); padding: 24px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.12);">
+          <div class="form-group">
+            <label for="customer-name">Tu nombre</label>
+            <input type="text" id="customer-name" placeholder="Ej: Martín" required />
+          </div>
+
+          <div class="form-group">
+            <label>Cantidad de bandejas (250 g c/u)</label>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="qty-minus" aria-label="Restar bandeja">−</button>
+              <strong id="qty-value" style="font-size: 1.3rem; min-width: 28px; text-align: center;">1</strong>
+              <button type="button" class="qty-btn" id="qty-plus" aria-label="Sumar bandeja">+</button>
+              <span style="margin-left: auto; font-weight: 700; color: #7ee2a8;" id="total-price">Total: $7000</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="delivery-zone">Zona / Modalidad en Lanús</label>
+            <select id="delivery-zone">
+              <option value="Lanús Oeste (Envío a domicilio)">Lanús Oeste — Envío a domicilio</option>
+              <option value="Lanús Este (Envío a domicilio)">Lanús Este — Envío a domicilio</option>
+              <option value="Remedios de Escalada (Envío a domicilio)">Remedios de Escalada — Envío a domicilio</option>
+              <option value="Valentín Alsina / Gerli (Envío a domicilio)">Valentín Alsina / Gerli — Envío a domicilio</option>
+              <option value="Punto de retiro Lanús (A coordinar)">Punto de retiro en Lanús (Sin costo de envío)</option>
+            </select>
+          </div>
+
+          <button type="button" id="reserve-btn" class="btn btn-primary" style="width: 100%; margin-top: 6px;">
+            Reservar cupo y ver datos de transferencia
+          </button>
+
+          <!-- Panel de transferencia y envío a WhatsApp -->
+          <div id="transfer-panel" class="transfer-box">
+            <p style="font-size: 0.9rem; color: #7ee2a8; font-weight: 700;">
+              ¡Cupo pre-reservado! Transferí el total para confirmar:
+            </p>
+            <div class="alias-row">
+              <span id="alias-text">SETAS.LANUS.MP</span>
+              <button type="button" id="copy-alias-btn" class="btn btn-outline" style="padding: 5px 12px; font-size: 0.78rem; color: #fff;">
+                Copiar alias
+              </button>
+            </div>
+            <p style="font-size: 0.82rem; color: #b7c2bc; margin-bottom: 12px;">
+              Titular: SETAS · Monto a transferir: <strong id="confirm-amount" style="color: #fff;">$7000</strong>
+            </p>
+            <a id="whatsapp-link" href="#" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; background: #25D366; color: #0c1f13;">
+              Enviar pedido y comprobante por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Q&A / PREGUNTAS FRECUENTES PARA PRINCIPIANTES -->
+    <section id="faq" class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Sacate todas las dudas</span>
+        <h2>Preguntas frecuentes sobre las gírgolas</h2>
+        <p>Si escuchaste hablar de los hongos como superalimento pero nunca los compraste frescos, esto te va a ayudar.</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <details open>
+          <summary>¿Qué sabor y textura tienen las gírgolas? ¿Son como el champiñón?</summary>
+          <p>Tienen un sabor más suave, delicado y levemente dulce/umami, pero su mayor diferencia es la textura: son mucho más firmes y carnosas que el champiñón común. Al dorarlas en sartén quedan tiernas por dentro y apenas crocantes en los bordes.</p>
+        </details>
+
+        <details>
+          <summary>¿Por qué importa tanto que sean "cosechadas en el día"?</summary>
+          <p>Las setas frescas tienen un alto contenido de agua natural. Cuando pasan muchos días en cámaras o verdulerías, pierden turgencia, aroma y parte de sus micronutrientes. Al recibirlas recién cosechadas en Lanús, tenés el producto en su punto máximo de frescura.</p>
+        </details>
+
+        <details>
+          <summary>¿Cómo las guardo en casa y cuánto duran?</summary>
+          <p>Guardalas en la heladera (en el cajón de verduras o estante medio) dentro de su bandeja respirable o envueltas en papel absorbente/bolsa de papel. Así se conservan frescas entre <strong>5 y 7 días</strong>. Evitá cerrarlas herméticamente en plástico sin ventilación.</p>
+        </details>
+
+        <details>
+          <summary>¿Se lavan antes de cocinarlas?</summary>
+          <p>No hace falta lavarlas bajo la canilla porque funcionan como una esponja y absorben agua (lo que impide que se doren bien). Como crecen en ambiente limpio y controlado, solo tenés que pasarles un paño apenas húmedo o servilleta si ves alguna partícula.</p>
+        </details>
+
+        <details>
+          <summary>¿Cuánto rinde una bandeja de 250 g?</summary>
+          <p>Rinde aproximadamente <strong>2 a 3 porciones</strong> como guarnición o componente principal de un salteado, tarta o pasta. A diferencia de otras verduras de hoja, mantienen muy buen volumen al cocinarse a fuego fuerte.</p>
+        </details>
+
+        <details>
+          <summary>¿Cómo coordinamos el envío o retiro en Lanús?</summary>
+          <p>Una vez que reservás tus bandejas y enviás el comprobante por WhatsApp, coordinamos la franja horaria según tu zona de Lanús (Oeste, Este, Escalada, Valentín Alsina o Gerli) o el punto de retiro sin cargo.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>SETAS · setas.com.ar</strong>
+      <p style="margin-top: 6px;">Gírgolas frescas del día en bandejas de 250 g · Lanús, Buenos Aires, Argentina.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* =====================================================================
+       CONFIGURACIÓN DIARIA (Editá estos 4 valores cada mañana en 10 segundos)
+       ===================================================================== */
+    const CONFIG = {
+      bandejasDisponibles: 18,      // Cantidad de bandejas de 250g cosechadas hoy
+      precioPorBandeja: 4500,       // Precio en pesos argentinos
+      aliasTransferencia: "SETAS.LANUS.MP",
+      whatsappNumero: "5491100000000" // Reemplazá por tu número con 54911...
+    };
+
+    // Estado inicial
+    let stockActual = CONFIG.bandejasDisponibles;
+    let cantidadSeleccionada = 1;
+
+    const stockDisplay = document.getElementById("stock-display");
+    const qtyValue = document.getElementById("qty-value");
+    const totalPrice = document.getElementById("total-price");
+    const unitPriceText = document.getElementById("unit-price-text");
+    const aliasText = document.getElementById("alias-text");
+
+    function formatearPesos(valor) {
+      return "$" + valor.toLocaleString("es-AR");
+    }
+
+    function actualizarUI() {
+      stockDisplay.textContent = stockActual;
+      qtyValue.textContent = cantidadSeleccionada;
+      totalPrice.textContent = "Total: " + formatearPesos(cantidadSeleccionada * CONFIG.precioPorBandeja);
+      unitPriceText.textContent = formatearPesos(CONFIG.precioPorBandeja);
+      aliasText.textContent = CONFIG.aliasTransferencia;
+    }
+
+    actualizarUI();
+
+    // Botones + y -
+    document.getElementById("qty-minus").addEventListener("click", () => {
+      if (cantidadSeleccionada > 1) {
+        cantidadSeleccionada--;
+        actualizarUI();
+      }
+    });
+
+    document.getElementById("qty-plus").addEventListener("click", () => {
+      if (cantidadSeleccionada < stockActual) {
+        cantidadSeleccionada++;
+        actualizarUI();
+      }
+    });
+
+    // Reservar cupo y armar enlace de WhatsApp
+    document.getElementById("reserve-btn").addEventListener("click", () => {
+      if (stockActual <= 0) {
+        alert("¡Se agotó la cosecha de hoy! Escribinos por WhatsApp para anotarte en la próxima tanda.");
+        return;
+      }
+
+      const nombre = document.getElementById("customer-name").value.trim() || "Vecino/a";
+      const zona = document.getElementById("delivery-zone").value;
+      const montoTotal = formatearPesos(cantidadSeleccionada * CONFIG.precioPorBandeja);
+
+      // Descuento visual del stock del día
+      stockActual = Math.max(0, stockActual - cantidadSeleccionada);
+      actualizarUI();
+
+      // Mostrar datos de transferencia
+      document.getElementById("confirm-amount").textContent = montoTotal;
+      const transferPanel = document.getElementById("transfer-panel");
+      transferPanel.style.display = "block";
+
+      // Armar mensaje prellenado para WhatsApp
+      const mensaje = `Hola SETAS! Soy *${nombre}*.\nQuiero confirmar mi reserva de hoy:\n• *Cantidad:* ${cantidadSeleccionada} bandeja(s) de gírgolas frescas (250g)\n• *Zona/Entrega:* ${zona}\n• *Total a transferir:* ${montoTotal}\n\nTe envío el comprobante por acá!`;
+      const urlWa = `https://wa.me/${CONFIG.whatsappNumero}?text=${encodeURIComponent(mensaje)}`;
+      document.getElementById("whatsapp-link").href = urlWa;
+    });
+
+    // Copiar Alias al portapapeles
+    document.getElementById("copy-alias-btn").addEventListener("click", (e) => {
+      navigator.clipboard.writeText(CONFIG.aliasTransferencia);
+      e.target.textContent = "¡Copiado!";
+      setTimeout(() => { e.target.textContent = "Copiar alias"; }, 2000);
+    });
+
+    // Pestañas interactivas de Cocina
+    document.querySelectorAll(".k-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".k-tab").forEach((t) => t.classList.remove("active"));
+        document.querySelectorAll(".k-panel").forEach((p) => p.classList.remove("active"));
+        tab.classList.add("active");
+        document.getElementById(tab.dataset.target).classList.add("active");
+      });
+    });
+
+    // Animaciones livianas al hacer scroll (IntersectionObserver)
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, idx) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add("visible");
+          }, idx * 65);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
